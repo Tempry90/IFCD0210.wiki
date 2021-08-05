@@ -44,13 +44,81 @@
 
 # Docker
 
-1.Buscaremos la imágen que queramos en 
+1.Busca la imágen que queramos en **[Docker Hub](https://hub.docker.com/)**
+
+2.La imagen seleccionada es esta: [https://hub.docker.com/_/docker](https://hub.docker.com/_/docker)
+
+![Captura 2](https://user-images.githubusercontent.com/82499989/128343733-f19a34ea-bdb8-4df2-853a-bed075945e96.PNG)
+
+3.Abrimos la terminal y ejecutamos el siguiente comando:
+
+   > ~$ docker run docker
+
+  Este comando descargara la imagen en nuestra terminal como muestra la siguiente imagen
+
+![docker](https://user-images.githubusercontent.com/82499989/128344349-a2404160-fae5-4006-8100-eab5915ab304.PNG)
+
+4.El siguiente paso será comprobar que nuestra imágen esta ararncada y en funcionamiento
+  
+  Para ello usamos el siguiente comando:
+  
+  >~$ docker ps
+
+  En la siguiente imagen vemos la información sobre la imagen y su funcionamiento
+
+  ![docker corriendo](https://user-images.githubusercontent.com/82499989/128344979-9778590b-7041-4eb9-8228-44828060a638.PNG)
+
+5.Utilizaremos portainer [http://localhost:9000/#!/1/docker/containers](http://localhost:9000/#!/1/docker/containers)
+
+ En este servidor podemos ver el estado de los diferentes contenedores
+
+ En este caso observaremos los Logs y las estadisticas de nuestro contenedor
 
 
-Utiliza
-https://hub.docker.com/_/docker
+![stats](https://user-images.githubusercontent.com/82499989/128350423-43b425aa-476c-4429-beeb-e9e1b7668365.PNG)
 
-# Ejercico 4
+
+
+
+![stat](https://user-images.githubusercontent.com/82499989/128346255-6503ce1e-a863-4ed9-b967-575732e9bd71.PNG)
+
+
+ 
+
+
+
+# Compose
+
+  ##código
+
+
+ ``version: "3.9"
+    
+services:
+  db:
+    image: mysql:5.7
+    volumes:
+      - focyl mysql_data:/var/lib/mysql
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: sergio
+      MYSQL_DATABASE: focyl
+      MYSQL_USER: wordpress
+      MYSQL_PASSWORD: sergio
+    ports:
+        - "4408:80"
+volumes:
+  db_data: {focyl-mysql-data.}``
+
+
 
 
 # Ejercicio 5
+
+# FIN DE EXAMEN
+
+![fin](https://user-images.githubusercontent.com/82499989/128351223-96bc18f9-1d74-4a9f-a8be-78840d7542d6.PNG)
+
+
+
+
