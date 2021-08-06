@@ -89,10 +89,10 @@
 
 # Compose
 
-  ##código
+  ## código
 
 
- ``version: "3.9"
+ ```version: "3.9"
     
 services:
   db:
@@ -108,7 +108,7 @@ services:
     ports:
         - "4408:80"
 volumes:
-  db_data: {focyl-mysql-data.}``
+  db_data: {focyl-mysql-data.}```
 
 
 
